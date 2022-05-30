@@ -18,4 +18,4 @@ This project is open source so that other FIRST teams may use it as a template
 7. Change files in the `public` directory with photos of your team
 8. Go through `pages` and `component` directories changing "Project Y" to your team name and "4153" to your team number.
 9. Change any paragraphs on pages you need to.
-10.  When your done, run 'yarn analyze` to see bundle size and check that your page builds before deploying to hosting
+10.  When your done, run `yarn analyze` to see bundle size and check that your page builds before deploying to hosting
